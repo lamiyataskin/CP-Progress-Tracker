@@ -5,8 +5,8 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0">
         <title>Settings - CP Progress Tracker</title>
         <link rel="stylesheet" href="CSS/settings.css">
-        <link rel="stylesheet" href="CSS/footer.css">
         <link rel="stylesheet" href="CSS/navbar.css">
+        <link rel="stylesheet" href="CSS/footer.css">
         <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
     </head>
@@ -27,6 +27,7 @@
                     <li><a href="dashboard.html">Dashboard</a></li>
                     <li><a href="profile.html">Profile</a></li>
                     <li><a href="contests.html">Contests</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
                     <li><a href="notifications.html">Notifications</a></li>
                     <li><a href="settings.html">Settings</a></li>
 
@@ -96,14 +97,15 @@
                             Receive reminders before contests.
                         </p>
                     </div>
-                </div>
-
-                <label class="switch">
-                    <input type="checkbox" checked>
+                    <label class="switch">
+                    <input type="checkbox" checked aria-label="Contest reminders">
                     <span>
 
                     </span>
                 </label>
+                </div>
+
+                
 
                 <div class="setting-item">
                     <div>
@@ -113,8 +115,9 @@
                         </p>
                     </div>
 
+
                     <label class="switch">
-                        <input type="checkbox" checked>
+                        <input type="checkbox" checked aria-label="Progress notifications">
                         <span></span>
                     </label>
                 </div>
@@ -146,7 +149,6 @@
                 © 2026 CP Progress Tracker. All Rights Reserved.
             </p>
         </footer>
-
 
 
     </body>
