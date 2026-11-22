@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+
+}
+
+body
+{
+    min-height:100vh;
+    background-image:url("../images/pp.jfif");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    flex-direction:column;
+
+
+}
+.settings-page
+{
+    width:90%;
+    max-width:1000px;
+    COLOR:#FFF;
+    margin:50px auto;
+    
+}
+
+.settings-header
+{
+    margin-bottom:30px;
+
+}
+.settings-header h1
+{
+    font-size:35px;
+    margin-bottom:10px;
+}
+.settings-header p
+{
+    font-size:17px;
+
+}
+
+.settings-header i
+{
+    margin-top:10px;
+    font-size:30px;
+   
+}
+.settings-card
+{
+    
+   
+    gap:22px;
+    background: transparent;
+    border:1px solid rgba(255, 254, 255, 0.2);
+    backdrop-filter:blur(80px);
+
+    border-radius:15px;
+    padding:25px 30px;
+    margin-bottom:20px;
+    
+    
+}
+.settings-card h2
+{
+    font-size:21px;
+    margin-bottom:20px;
+}
+
+.settings-card h2 i
+{
+    margin-right:10px;
+   
+}
+
+.setting-item
+{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    padding:15px 0;
+    border-top: 1px solid rgba(255, 254, 255, 0.3);
+
+
+}
+.setting-item h3
+{
+    font-size:15px;
+    margin-bottom:8px;
+}
+.setting-item p
+{
+    font-size:13px;
+
+}
+
+.setting-item a:hover,.setting-item button:hover
+{
+    
+    transform:translateY(-3px);
+   
+}
+
+.setting-item a,.setting-item button 
+{
+    display:inline-block;
+    background:#fff;
+    border:none;
+    outline:none;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:15px;
+    color:#333;
+
+    font-weight:600;
+    transition:0.3s;
+    padding:10px 20px;
+    text-decoration:none;
+
+    margin-top:10px;
+ 
+
+}
+.switch 
+{
+    display:inline-block;
+    position:relative;
+    
+    min-width:48px;
+    height:25px;
+
+}
+
+.switch input 
+{
+    opacity: 0;
+    width :0;
+    height:0;
+}
+.switch span
+{
+    background:rgba(255, 255, 255, 0.3);
+    border-radius:25px;
+    position:absolute;
+    inset:0;
+    
+    cursor:pointer;
+    transition:0.3s;
+}
+.switch span::before 
+{
+    content:"";
+    position:absolute;
+    width:19px;
+    height:19px;
+    left:3px;
+    bottom:3px;
+    background:#fff;
+    border-radius:50%;
+    transition:0.3s;
+
+}
+.switch input:checked+span 
+{
+    background:rgba(255, 255, 255, 0.7);
+}
+
+
+.switch input:checked + span::before 
+{
+    transform:translateX(23px);
+
+}
