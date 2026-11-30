@@ -3,23 +3,23 @@ form.addEventListener("submit",function(e)
 {
     e.preventDefault();
     let email=document.getElementById("email").value.trim();
-    let password =document.getElementById("password").value;
+    let pass=document.getElementById("pass").value;
     let users=JSON.parse(localStorage.getItem("users")) || [] ;
     let user=users.find(function(u) 
     {
-        return u.email === email &&  u.password === password;
+        return u.email===email &&  u.pass===pass;
 
     });
 
 
     if(user) 
     {
-        localStorage.setItem("loggedInUser",JSON.stringify(user));
+        localStorage.setItem("loginuser",JSON.stringify(user));
         alert("Login Successful!");
         let profile=JSON.parse(localStorage.getItem("profileData"));
         if(profile && profile.username) 
         {
-            window.location.href ="dashboard.html";
+            window.location.href="dashboard.html";
         } 
         else 
         {
@@ -32,4 +32,6 @@ form.addEventListener("submit",function(e)
         alert("Invalid Email or Password!");
 
     }
+
+    
 });
